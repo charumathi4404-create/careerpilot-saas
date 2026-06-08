@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>CareerPilot AI</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>🚀 CareerPilot AI</h1>
+
+        <button onclick="toggleTheme()">
+            🌙 Toggle Theme
+        </button>
+
+        <p>Autonomous Career Growth Agent</p>
+
+        <h2>📄 Upload Resume (PDF)</h2>
+
+        <input type="file" id="resumeFile" accept=".pdf">
+
+        <br><br>
+
+        <button onclick="uploadResume()">
+            Upload PDF
+        </button>
+
+        <textarea id="resume" placeholder="Paste your Resume Here"></textarea>
+
+        <h2>🎯 Target Role</h2>
+
+        <input type="text" id="targetRole" placeholder="Example: Cloud Engineer">
+
+        <div class="agents">
+
+            <div class="agent">📄 Resume Agent</div>
+            <div class="arrow">↓</div>
+
+            <div class="agent">🧠 Skill Agent</div>
+            <div class="arrow">↓</div>
+
+            <div class="agent">🚀 Roadmap Agent</div>
+            <div class="arrow">↓</div>
+
+            <div class="agent">🎤 Interview Agent</div>
+            <div class="arrow">↓</div>
+
+            <div class="agent">📧 Email Agent</div>
+
+        </div>
+
+        <button onclick="analyzeResume()">
+            Analyze Resume
+        </button>
+
+        <!-- Dashboard -->
+
+        <div class="dashboard">
+
+            <div class="card">
+                <h3>Resume Score</h3>
+                <p id="score">0%</p>
+            </div>
+
+            <div class="card">
+                <h3>Career Match</h3>
+                <p id="match">0%</p>
+            </div>
+
+        </div>
+
+        <!-- 📜 Analysis History (CORRECT PLACE) -->
+        <div class="section">
+
+            <h2>📜 Analysis History</h2>
+
+            <button onclick="loadHistory()">
+                Load History
+            </button>
+
+            <ul id="history"></ul>
+
+        </div>
+
+        <!-- Skills Found -->
+
+        <div class="section">
+            <h2>✅ Skills Found</h2>
+            <ul id="skills"></ul>
+        </div>
+
+        <!-- Missing Skills -->
+
+        <div class="section">
+            <h2>❌ Missing Skills</h2>
+            <ul id="missing"></ul>
+        </div>
+
+        <!-- Roadmap -->
+
+        <div class="section">
+            <h2>🚀 Learning Roadmap</h2>
+            <ul id="roadmap"></ul>
+        </div>
+
+        <!-- Interview -->
+
+        <div class="section">
+            <h2>🎤 Interview Questions</h2>
+            <ul id="questions"></ul>
+        </div>
+
+        <!-- Analytics -->
+
+        <div class="section">
+            <h2>📊 Skill Analytics</h2>
+            <canvas id="skillChart"></canvas>
+        </div>
+
+        <!-- Progress -->
+
+        <div class="section">
+            <h2>📈 Learning Progress</h2>
+
+            <div class="progress-container">
+                <div id="progressBar" class="progress-bar">0%</div>
+            </div>
+
+        </div>
+
+        <!-- Career Simulator -->
+
+        <div class="section">
+            <h2>🎯 Career Simulator</h2>
+
+            <button onclick="simulateCareer()">
+                Generate Career Path
+            </button>
+
+            <ul id="careerPath"></ul>
+
+        </div>
+
+        <!-- AI Coach -->
+
+        <div class="section">
+            <h2>🤖 AI Career Coach</h2>
+
+            <input type="text" id="userQuestion" placeholder="Ask career question">
+
+            <br><br>
+
+            <button onclick="askCoach()">
+                Ask Coach
+            </button>
+
+            <p id="coachAnswer"></p>
+
+        </div>
+
+        <!-- Job Recommendation -->
+
+        <div class="section">
+            <h2>💼 Job Recommendation Agent</h2>
+
+            <button onclick="recommendJobs()">
+                Get Recommended Jobs
+            </button>
+
+            <ul id="jobs"></ul>
+
+        </div>
+
+        <!-- PDF Report -->
+
+        <div class="section">
+            <h2>📄 Export Report</h2>
+
+            <button onclick="downloadReport()">
+                Download PDF Report
+            </button>
+
+        </div>
+
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="script.js"></script>
+
+</body>
+
+</html>
